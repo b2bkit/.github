@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in B2BKit doesn't work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. pnpm dev\n2. Sign in on mobile\n3. ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [API, Web, Mobile (iOS), Mobile (Android), Auth, Billing, Database, AI rules, Docs, CLI]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: B2BKit version or commit
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Node and pnpm versions, device or simulator.

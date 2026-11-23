@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/b2bkit/b2bkit-community/discussions
+    about: Ask a question or suggest a module.
+  - name: Done-For-You projects
+    url: https://b2bkit.dev/#waitlist-done_for_you
+    about: Get a web and mobile MVP built on B2BKit.

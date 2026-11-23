@@ -1,0 +1,24 @@
+name: Feature or module request
+description: Suggest something B2BKit should include.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to build?
+      description: The client or product need behind the request.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Platforms
+      options:
+        - label: Web
+        - label: iOS
+        - label: Android
+        - label: Desktop
