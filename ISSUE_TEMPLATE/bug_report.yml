@@ -20,7 +20,7 @@ body:
     id: area
     attributes:
       label: Area
-      options: [API, Web, Mobile (iOS), Mobile (Android), Auth, Billing, Database, AI rules, Docs, CLI]
+      options: [API, Web, Mobile (iOS), Mobile (Android), Auth, Billing, Database, AI chat, Knowledge base, Agent files, CLI, Docs]
     validations:
       required: true
   - type: input
